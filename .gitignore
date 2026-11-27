@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Env / secrets
+*.env
+.env.local
+
+# IDE / OS
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
