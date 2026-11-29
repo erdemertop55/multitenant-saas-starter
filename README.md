@@ -1,6 +1,6 @@
 # Multi-tenant SaaS Starter (.NET 10 + React)
 
-![CI](https://github.com/USER/multitenant-saas-starter/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/erdemertop55/multitenant-saas-starter/actions/workflows/ci.yml/badge.svg)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4)
 ![React](https://img.shields.io/badge/React-18-61DAFB)
 ![License](https://img.shields.io/badge/license-MIT-green)
